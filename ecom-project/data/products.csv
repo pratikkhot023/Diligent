@@ -1,0 +1,202 @@
+product_id,product_name,category,price
+1,Wireless Bluetooth Headphones,Electronics,79.99
+2,Cotton T-Shirt - Blue,Clothing,19.99
+3,Stainless Steel Water Bottle,Home & Kitchen,24.99
+4,Smartphone Case - Clear,Electronics,14.99
+5,Running Shoes - Black,Footwear,89.99
+6,Coffee Maker - 12 Cup,Home & Kitchen,49.99
+7,Leather Wallet - Brown,Accessories,34.99
+8,Yoga Mat - Purple,Fitness,29.99
+9,LED Desk Lamp,Home & Kitchen,39.99
+10,Denim Jeans - Classic Fit,Clothing,59.99
+11,Wireless Mouse,Electronics,24.99
+12,Backpack - Black,Accessories,44.99
+13,Blender - 1000W,Home & Kitchen,79.99
+14,Sunglasses - Aviator,Accessories,49.99
+15,Wireless Charger,Electronics,19.99
+16,Hoodie - Gray,Clothing,39.99
+17,Resistance Bands Set,Fitness,24.99
+18,Ceramic Coffee Mug Set,Home & Kitchen,18.99
+19,Smart Watch,Electronics,199.99
+20,Canvas Sneakers - White,Footwear,54.99
+21,Portable Speaker,Electronics,59.99
+22,Winter Jacket - Navy,Clothing,89.99
+23,Kitchen Knife Set,Home & Kitchen,69.99
+24,Gym Bag - Red,Fitness,34.99
+25,USB-C Cable - 6ft,Electronics,12.99
+26,Summer Dress - Floral,Clothing,34.99
+27,Air Fryer - 5.5QT,Home & Kitchen,99.99
+28,Baseball Cap - Black,Accessories,19.99
+29,Tablet Stand,Electronics,24.99
+30,Ankle Boots - Brown,Footwear,74.99
+31,Wireless Earbuds,Electronics,89.99
+32,Polo Shirt - White,Clothing,29.99
+33,Stand Mixer - Red,Home & Kitchen,149.99
+34,Dumbbell Set - 20lbs,Fitness,49.99
+35,Phone Screen Protector,Electronics,9.99
+36,Cardigan - Beige,Clothing,44.99
+37,Toaster - 4 Slice,Home & Kitchen,39.99
+38,Crossbody Bag - Tan,Accessories,39.99
+39,HD Webcam,Electronics,79.99
+40,High-Top Sneakers - Red,Footwear,64.99
+41,Mechanical Keyboard,Electronics,119.99
+42,Chinos - Khaki,Clothing,49.99
+43,Instant Pot - 6QT,Home & Kitchen,89.99
+44,Yoga Block Set,Fitness,14.99
+45,Power Bank - 20000mAh,Electronics,34.99
+46,Maxi Dress - Navy,Clothing,39.99
+47,Vacuum Cleaner - Cordless,Home & Kitchen,199.99
+48,Leather Belt - Black,Accessories,29.99
+49,Gaming Headset,Electronics,99.99
+50,Loafers - Black,Footwear,69.99
+51,Monitor Stand,Electronics,49.99
+52,Flannel Shirt - Red,Clothing,34.99
+53,Coffee Grinder,Home & Kitchen,44.99
+54,Kettlebell - 15lbs,Fitness,39.99
+55,USB Hub - 7 Port,Electronics,24.99
+56,Leggings - Black,Clothing,24.99
+57,Food Processor,Home & Kitchen,79.99
+58,Watch - Silver,Accessories,89.99
+59,External SSD - 1TB,Electronics,109.99
+60,Oxford Shoes - Brown,Footwear,79.99
+61,Microphone - USB,Electronics,69.99
+62,Blazer - Navy,Clothing,89.99
+63,Slow Cooker - 6QT,Home & Kitchen,49.99
+64,Jump Rope,Fitness,12.99
+65,HDMI Cable - 10ft,Electronics,14.99
+66,Tank Top - White,Clothing,14.99
+67,Pressure Cooker,Home & Kitchen,69.99
+68,Backpack - Gray,Accessories,49.99
+69,Graphics Tablet,Electronics,149.99
+70,Sandals - Brown,Footwear,34.99
+71,WiFi Router,Electronics,89.99
+72,Shorts - Khaki,Clothing,24.99
+73,Espresso Machine,Home & Kitchen,299.99
+74,Exercise Mat,Fitness,19.99
+75,SD Card - 128GB,Electronics,19.99
+76,Button-Down Shirt - Blue,Clothing,39.99
+77,Standing Desk Converter,Home & Kitchen,199.99
+78,Water Bottle - Insulated,Accessories,29.99
+79,Smart TV - 55 inch,Electronics,499.99
+80,Flip Flops - Blue,Footwear,14.99
+81,Noise-Cancelling Headphones,Electronics,249.99
+82,Windbreaker - Black,Clothing,44.99
+83,Air Purifier,Home & Kitchen,149.99
+84,Pull-Up Bar,Fitness,34.99
+85,Thunderbolt Cable,Electronics,29.99
+86,Skirt - Black,Clothing,29.99
+87,Rice Cooker,Home & Kitchen,39.99
+88,Wallet - RFID Blocking,Accessories,44.99
+89,Drone - 4K Camera,Electronics,399.99
+90,Ankle Socks - 6 Pack,Footwear,12.99
+91,Smart Thermostat,Electronics,199.99
+92,Scarf - Wool,Clothing,24.99
+93,Humidifier,Home & Kitchen,49.99
+94,Resistance Loop Bands,Fitness,16.99
+95,USB Flash Drive - 64GB,Electronics,12.99
+96,Beanie - Gray,Clothing,16.99
+97,Desk Organizer,Home & Kitchen,24.99
+98,Cross-Training Shoes,Footwear,94.99
+99,Streaming Device,Electronics,49.99
+100,Winter Gloves,Clothing,19.99
+101,Smart Doorbell,Electronics,179.99
+102,Long Sleeve Tee - Gray,Clothing,22.99
+103,Blender Bottle,Fitness,12.99
+104,Desk Chair - Ergonomic,Home & Kitchen,249.99
+105,Wireless Keyboard,Electronics,79.99
+106,Jeans - Skinny Fit,Clothing,64.99
+107,Smart Light Bulbs - 4 Pack,Home & Kitchen,39.99
+108,Baseball Cap - Blue,Accessories,21.99
+109,Action Camera,Electronics,199.99
+110,Slip-On Sneakers,Footwear,49.99
+111,Smart Speaker,Electronics,99.99
+112,Cardigan - Navy,Clothing,47.99
+113,Robot Vacuum,Home & Kitchen,299.99
+114,Ankle Weights - 5lbs,Fitness,24.99
+115,USB-C Hub,Electronics,34.99
+116,Maxi Skirt - Floral,Clothing,32.99
+117,Smart Lock,Home & Kitchen,149.99
+118,Leather Gloves,Accessories,34.99
+119,VR Headset,Electronics,299.99
+120,Work Boots - Steel Toe,Footwear,119.99
+121,Smart Scale,Electronics,49.99
+122,Blazer - Black,Clothing,94.99
+123,Smart Refrigerator,Home & Kitchen,1999.99
+124,Yoga Strap,Fitness,9.99
+125,Network Switch,Electronics,59.99
+126,Summer Shorts - Blue,Clothing,19.99
+127,Smart Oven,Home & Kitchen,399.99
+128,Crossbody Bag - Black,Accessories,42.99
+129,Smartphone - Latest Model,Electronics,899.99
+130,Flip Flops - Black,Footwear,16.99
+131,Smart Ring,Electronics,249.99
+132,Denim Jacket,Clothing,69.99
+133,Smart Washer,Home & Kitchen,799.99
+134,Resistance Bands - Heavy Duty,Fitness,29.99
+135,USB-C to HDMI Adapter,Electronics,19.99
+136,Summer Dress - Striped,Clothing,36.99
+137,Smart Dryer,Home & Kitchen,699.99
+138,Leather Backpack,Accessories,89.99
+139,Laptop - 15 inch,Electronics,999.99
+140,Canvas Shoes - Blue,Footwear,44.99
+141,Smart Mirror,Electronics,599.99
+142,Winter Coat - Black,Clothing,129.99
+143,Smart Dishwasher,Home & Kitchen,599.99
+144,Adjustable Dumbbells,Fitness,199.99
+145,USB-C Charger - 65W,Electronics,29.99
+146,Cardigan - Gray,Clothing,41.99
+147,Smart Blinds,Home & Kitchen,149.99
+148,Watch - Gold,Accessories,119.99
+149,Tablet - 10 inch,Electronics,329.99
+150,Ankle Boots - Black,Footwear,79.99
+151,Smart Security Camera,Electronics,129.99
+152,Flannel Shirt - Blue,Clothing,37.99
+153,Smart Coffee Maker,Home & Kitchen,199.99
+154,Yoga Wheel,Fitness,34.99
+155,USB-C Cable - 10ft,Electronics,16.99
+156,Leggings - Gray,Clothing,26.99
+157,Smart Air Fryer,Home & Kitchen,179.99
+158,Baseball Cap - Red,Accessories,18.99
+159,Smartphone - Mid-Range,Electronics,449.99
+160,Loafers - Brown,Footwear,74.99
+161,Smart TV - 65 inch,Electronics,699.99
+162,Blazer - Gray,Clothing,87.99
+163,Smart Microwave,Home & Kitchen,249.99
+164,Jump Rope - Weighted,Fitness,19.99
+165,USB Hub - 4 Port,Electronics,19.99
+166,Tank Top - Black,Clothing,16.99
+167,Smart Toaster,Home & Kitchen,89.99
+168,Crossbody Bag - Red,Accessories,38.99
+169,Smartphone - Budget,Electronics,199.99
+170,Sandals - Black,Footwear,39.99
+171,Smart Thermostat - Pro,Electronics,249.99
+172,Shorts - Navy,Clothing,22.99
+173,Smart Refrigerator - Compact,Home & Kitchen,899.99
+174,Exercise Ball,Fitness,24.99
+175,USB Flash Drive - 128GB,Electronics,18.99
+176,Button-Down Shirt - White,Clothing,41.99
+177,Smart Oven - Countertop,Home & Kitchen,299.99
+178,Water Bottle - Glass,Accessories,22.99
+179,Smart TV - 75 inch,Electronics,999.99
+180,Flip Flops - White,Footwear,15.99
+181,Smart Speaker - Mini,Electronics,49.99
+182,Windbreaker - Blue,Clothing,46.99
+183,Smart Air Purifier,Home & Kitchen,199.99
+184,Pull-Up Bar - Doorway,Fitness,39.99
+185,Thunderbolt 3 Cable,Electronics,34.99
+186,Skirt - Navy,Clothing,31.99
+187,Smart Rice Cooker,Home & Kitchen,79.99
+188,Wallet - Leather,Accessories,49.99
+189,Smartphone - Flagship,Electronics,1199.99
+190,Ankle Socks - 12 Pack,Footwear,18.99
+191,Smart Doorbell - Pro,Electronics,249.99
+192,Scarf - Cashmere,Clothing,34.99
+193,Smart Humidifier,Home & Kitchen,79.99
+194,Resistance Loop Bands - Set,Fitness,22.99
+195,USB-C Flash Drive,Electronics,24.99
+196,Beanie - Black,Clothing,18.99
+197,Smart Desk,Home & Kitchen,499.99
+198,Cross-Training Shoes - Pro,Footwear,129.99
+199,Smart Streaming Device,Electronics,79.99
+200,Winter Gloves - Leather,Clothing,29.99
+
